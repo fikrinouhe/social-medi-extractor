@@ -1,0 +1,5 @@
+node_modules
+.next
+.git
+app.tar.gz
+.DS_Store
